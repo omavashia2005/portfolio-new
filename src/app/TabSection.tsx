@@ -39,7 +39,7 @@ const builtProjects: Row[] = [
 ];
 
 const ossContribs: Row[] = [
-	{ name: 'rust-clippy', icon: 'rust', href: 'https://github.com/rust-lang/rust-clippy/pull/17902', description: 'Added call_missing_target_feature restriction and MIR lints', note: 'The official Rust linter. Queued for merging' },
+	{ name: 'rust-clippy', icon: 'rust', href: 'https://github.com/rust-lang/rust-clippy/pull/17902', description: 'Added call_missing_target_feature restriction and MIR lints', note: 'The official Rust linter. Merged' },
 	{ name: 'Apache Texera', icon: 'apache', href: 'https://github.com/apache/texera/pull/9020', description: 'Dropped unused generated protobuf TypeScript from the frontend', note: 'Human-AI collaborative data science with visual workflows. Merged' },
 	{ name: 'nvim-gpui', icon: 'neovim', href: 'https://github.com/imkerberos/nvim-gpui/pull/3', description: 'Made the themed titlebar optional', note: 'GPU-rendered Neovim frontend. Merged' },
 	{ name: '3DRealCar', icon: 'repo', href: 'https://github.com/xiaobiaodu/3DRealCar_Toolkit/pull/39', description: 'Fixed an infinite loop in the data processing pipeline', note: 'ICCV 2025 in-the-wild RGB-D car dataset. Merged' },
@@ -119,6 +119,14 @@ const readingList = [
 		href: 'https://cwispy.substack.com/p/3978',
 		note: 'Running 10 Claudes in parallel gives me the same ADHD',
 		category: 'design & taste',
+	},
+	{
+		title: 'Go v/s Rust: What happens under the hood',
+		icon: 'planetscale' as IconName,
+		author: 'Ahmed Darwich',
+		href: 'https://planetscale.com/blog/go-vs-rust',
+		note: 'Go internals are fun',
+		category: 'tech',
 	},
 	{
 		title: 'How we built Pingora, the proxy that connects Cloudflare to the Internet',
